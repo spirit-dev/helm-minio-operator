@@ -1,0 +1,26 @@
+apiVersion: v2
+name: minio-operator
+description: MinIO Operator Helm Chart
+home: https://min.io
+icon: https://raw.githubusercontent.com/minio/minio/master/.github/assets/minio-logo.svg
+sources:
+  - https://github.com/minio/operator
+dependencies:
+  - name: operator
+    repository: https://operator.min.io
+    version: 7.1.1
+
+type: application
+
+# renovate: datasource=helm depName=operator repository=https://operator.min.io
+version: "7.1.1"
+
+# renovate: datasource=github-releases depName=minio/operator
+appVersion: v7.1.1
+
+keywords:
+  - minio
+  - operator
+  - s3
+  - storage
+  - object-storage
