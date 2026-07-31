@@ -1,8 +1,6 @@
 # minio-operator
 
-[![GitLab Sync](https://img.shields.io/badge/gitlab_sync-minio_operator-blue?style=for-the-badge&logo=gitlab)](https://gitlab-internal.spirit-dev.net/github-mirror/helm-minio-operator) <!-- markdownlint-disable MD041 -->
-[![GitHub Mirror](https://img.shields.io/badge/github_mirror-minio_operator-blue?style=for-the-badge&logo=github)](https://github.com/spirit-dev/helm-minio-operator)
-[![App Status](https://argocd-internal.spirit-dev.net/api/badge?name=minio-operator-turingpi&revision=true&showAppName=true)](https://argocd-internal.spirit-dev.net/applications/minio-operator-turingpi)
+
 
 <!--TOC-->
 
@@ -20,4 +18,4 @@ The installation should be done in two steps:
 ```shell
 #> make dry-run ENV=<ENV>
 #> make install ENV=<ENV>
-```
+``
